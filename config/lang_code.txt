@@ -1,0 +1,4 @@
+法语fr, 德语de, 俄语ru, 意大利语it,  西班牙语es,
+匈牙利语hu, 波兰语pl, 葡萄牙语pt-pt, 丹麦语da, 荷兰语nl, 
+阿拉伯语ar, 泰语th, 越南语vi,  朝鲜语ko, 
+维吾尔语ug, 藏语bo, 繁体中文zh-Hant

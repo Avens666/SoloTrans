@@ -1,0 +1,552 @@
+{
+    "input_lang": {
+        "zh": "输入语言",
+        "en": "Input"
+    },
+    "output_lang": {
+        "zh": "输出语言",
+        "en": "Output"
+    },
+    "select_service": {
+        "zh": "选择翻译模型",
+        "en": "Model"
+    },
+    "ui_language": {
+        "zh": "界面语言",
+        "en": "UI Language"
+    },
+    "local_model": {
+        "zh": "本地模型",
+        "en": "Local Model"
+    },
+    "load_local_model": {
+        "zh": "加载本地模型",
+        "en": "Load Model"
+    },
+    "device_auto": {
+        "zh": "自动",
+        "en": "Auto"
+    },
+    "app_author": {
+        "zh": " 制作:Avens666",
+        "en": " Author: Avens666"
+    },
+    "online_help": {
+        "zh": "在线帮助",
+        "en": "Help"
+    },
+    "open_trans_doc": {
+        "zh": "打开翻译文档",
+        "en": "Open Translated Doc"
+    },
+    "tab_doc_trans": {
+        "zh": "全格式文档翻译",
+        "en": "Doc Translation"
+    },
+    "tab_ppt_trans": {
+        "zh": "PPT翻译",
+        "en": "PPT Translation"
+    },
+    "tab_ppt_manual": {
+        "zh": "PPT翻译修正",
+        "en": "PPT Correction"
+    },
+    "tab_direct_trans": {
+        "zh": "直接翻译工具",
+        "en": "Direct Translator"
+    },
+    "tab_3rd_party": {
+        "zh": "第三方模型设置",
+        "en": "3rd Party Model"
+    },
+    "pdf_param_title": {
+        "zh": "此参数仅对PDF文档翻译有效",
+        "en": "Parameters for PDF Only"
+    },
+    "doc_support_info": {
+        "zh": "支持PPT(.pptx) Word(.docx) Excel(.xls .xlsx) PDF(.pdf) Markdown(.md) 电子书(.epub) 字幕(.srt) 文本(.txt) 格式翻译 \n注意不支持doc格式,需要转换为docx格式再翻译; xls翻译效果没有xlsx好, 建议将xls文件转为xlsx后再翻译",
+        "en": "Supports PPT(.pptx), Word(.docx), Excel(.xls .xlsx), PDF(.pdf), Markdown(.md), Ebook(.epub), Subtitle(.srt), Text(.txt).\nNote: .doc not supported, convert to .docx. .xlsx preferred over .xls."
+    },
+    "select_file": {
+        "zh": "选择文件",
+        "en": "Open File"
+    },
+    "pdf_page_range": {
+        "zh": "设置PDF翻译页面范围",
+        "en": "PDF Page Range"
+    },
+    "trans_save_file": {
+        "zh": "翻译并保存文件",
+        "en": "Translate & Save"
+    },
+    "stop_process": {
+        "zh": "中断处理",
+        "en": "Stop"
+    },
+    "dual_output": {
+        "zh": "双语对照输出",
+        "en": "Bilingual Output"
+    },
+    "ignore_english": {
+        "zh": "忽略英文及字符",
+        "en": "Ignore English"
+    },
+    "continue_mode": {
+        "zh": "继续模式",
+        "en": "Continue Mode"
+    },
+    "ppt_support_info": {
+        "zh": "此功能使用微软Office接口，需要安装Office软件(WPS不行)",
+        "en": "Uses MS Office API. Requires MS Office (WPS not supported)."
+    },
+    "title_error": {
+        "zh": "错误",
+        "en": "Error"
+    },
+    "title_success": {
+        "zh": "成功",
+        "en": "Success"
+    },
+    "title_info": {
+        "zh": "提示",
+        "en": "Info"
+    },
+    "msg_fill_model_info": {
+        "zh": "请填写完整的模型配置信息",
+        "en": "Please fill in complete model configuration."
+    },
+    "msg_model_saved": {
+        "zh": "模型配置已保存",
+        "en": "Model configuration saved."
+    },
+    "msg_config_saved": {
+        "zh": "第三方模型配置已保存到 config.ini 文件中！",
+        "en": "3rd party model config saved to config.ini!"
+    },
+    "msg_select_ppt": {
+        "zh": "请先选择PPT文件",
+        "en": "Please select a PPT file first."
+    },
+    "msg_input_page_err": {
+        "zh": "输入的页面编号格式错误: ",
+        "en": "Invalid page number format: "
+    },
+    "ppt_page_range_label": {
+        "zh": "待处理幻灯片编号:",
+        "en": "Slides to Process:"
+    },
+    "review_quality": {
+        "zh": "翻译质量评审",
+        "en": "Review Quality"
+    },
+    "select_domain": {
+        "zh": "选择领域:\n可以编辑",
+        "en": "Select Domain:\nEditable"
+    },
+    "update_page_data": {
+        "zh": "更新页面数据",
+        "en": "Update Page Data"
+    },
+    "save_file": {
+        "zh": "保存文件",
+        "en": "Save File"
+    },
+    "import_csv_update": {
+        "zh": "导入csv文件批量更新页面",
+        "en": "Import CSV Update"
+    },
+    "translate_btn": {
+        "zh": "翻译",
+        "en": "Translate"
+    },
+    "chat_only": {
+        "zh": "纯问答",
+        "en": "Chat Only"
+    },
+    "select_model_label": {
+        "zh": "选择模型:",
+        "en": "Select Model:"
+    },
+    "add_model": {
+        "zh": "添加",
+        "en": "Add"
+    },
+    "delete_model": {
+        "zh": "删除",
+        "en": "Delete"
+    },
+    "model_config_title": {
+        "zh": "模型配置",
+        "en": "Model Config"
+    },
+    "model_url_label": {
+        "zh": "大模型访问路径:",
+        "en": "Model URL:"
+    },
+    "model_key_label": {
+        "zh": "大模型密钥:",
+        "en": "Model Key:"
+    },
+    "model_name_label": {
+        "zh": "模型名称:",
+        "en": "Model Name:"
+    },
+    "model_alias_label": {
+        "zh": "模型别名:",
+        "en": "Model Alias:"
+    },
+    "save_config": {
+        "zh": "保存当前配置",
+        "en": "Save Configuration"
+    },
+    "msg_config_service": {
+        "zh": "请先配置第三方模型服务",
+        "en": "Please configure 3rd party model service first."
+    },
+    "msg_config_key": {
+        "zh": "请先配置第三方模型的访问路径和密钥",
+        "en": "Please configure URL and Key for 3rd party model."
+    },
+    "msg_req_error": {
+        "zh": "请求AI服务报错: ",
+        "en": "Request AI service error: "
+    },
+    "msg_load_local": {
+        "zh": "本地HYMT模型未加载，请先加载模型",
+        "en": "Local HYMT model not loaded. Please load it first."
+    },
+    "msg_local_error": {
+        "zh": "本地模型翻译报错: ",
+        "en": "Local model translation error: "
+    },
+    "title_trans_error": {
+        "zh": "翻译错误",
+        "en": "Translation Error"
+    },
+    "msg_trans_fail_prefix": {
+        "zh": "第",
+        "en": "Page "
+    },
+    "msg_trans_fail_suffix": {
+        "zh": "页翻译失败，AI服务未返回有效结果",
+        "en": " translation failed. Invalid response from AI."
+    },
+    "msg_process_done": {
+        "zh": "处理完成，请保存文件!",
+        "en": "Processing done. Please save the file!"
+    },
+    "msg_no_file_open": {
+        "zh": "没有打开文件 ！",
+        "en": "No file opened!"
+    },
+    "msg_saved_to": {
+        "zh": "已保存到 ",
+        "en": "Saved to "
+    },
+    "msg_model_load_fail": {
+        "zh": "模型加载失败: ",
+        "en": "Model load failed: "
+    },
+    "msg_lang_same": {
+        "zh": "输入语言和输出语言相同!",
+        "en": "Input and output languages are the same!"
+    },
+    "msg_file_open_fail": {
+        "zh": "文件打开失败",
+        "en": "File open failed"
+    },
+    "msg_page_err": {
+        "zh": "编号设置错误",
+        "en": "Page number setting error"
+    },
+    "msg_no_trans_doc": {
+        "zh": "还没有生成翻译文档! ",
+        "en": "No translated document generated yet!"
+    },
+    "msg_fill_new_model": {
+        "zh": "请在下方输入框中填写新模型的配置信息，然后点击'保存当前配置'按钮",
+        "en": "Please fill in new model info below and click 'Save Configuration'."
+    },
+    "msg_no_del_model": {
+        "zh": "没有可删除的模型配置",
+        "en": "No model configuration to delete."
+    },
+    "title_gpu_unavailable": {
+        "zh": "GPU 加速不可用",
+        "en": "GPU Unavailable"
+    },
+    "msg_no_cuda": {
+        "zh": "当前环境不支持CUDA，已自动切换到CPU模式",
+        "en": "CUDA not available, switched to CPU mode."
+    },
+    "msg_ppt_warn": {
+        "zh": "PPT文件建议用专门的PPT翻译功能翻译，是否继续？",
+        "en": "PPT file recommended for PPT translation sheet. Continue?"
+    },
+    "msg_select_ppt_first": {
+        "zh": "请先选择PPT文件",
+        "en": "Please select a PPT file first."
+    },
+    "tip_pdf_page": {
+        "zh": "[空表示全部翻译],可以类似如下格式设置要翻译的页面编号,\n '2,15,9-12,20' ",
+        "en": "[Empty for all], set page numbers like:\n '2,15,9-12,20' "
+    },
+    "tip_update_slide": {
+        "zh": "根据对话框中文本更新指定的幻灯片页面",
+        "en": "Update specified slide with text from dialog."
+    },
+    "tip_save_slide": {
+        "zh": "保存幻灯片文件,文件名追加_fix后缀",
+        "en": "Save slide file, appending _fix to filename."
+    },
+    "tip_import_csv": {
+        "zh": "根据导入的csv文件更新幻灯片文件,注意更新后需要点击保存文件",
+        "en": "Update slides from imported CSV. Remember to save file after update."
+    },
+    "tip_trans_btn": {
+        "zh": "翻译左侧输入框内容，输出到右侧输入框",
+        "en": "Translate left input to right output."
+    },
+    "tip_chat_btn": {
+        "zh": "直接进行AI问答,左侧输入问题,右侧回答",
+        "en": "Direct AI Chat. Input question on left, answer on right."
+    },
+    "debug_mode": {
+        "zh": "调试模式",
+        "en": "Debug Mode"
+    },
+    "service_desc_tooltip": {
+        "zh": "翻译服务说明:\n本地HYMT模型: 本地部署的开源翻译模型，无需网络连接\n第三方模型: 调用配置的外部模型服务（如通义千问、OpenAI等）",
+        "en": "Service Info:\nLocal HYMT: Offline open-source model.\n3rd Party: External APIs (Qwen, OpenAI, etc.)"
+    },
+    "tip_open_doc": {
+        "zh": "打开最新翻译生成的文档",
+        "en": "Open latest translated document"
+    },
+    "tip_dual_output": {
+        "zh": "仅对PDF和Excel文档有效\n 如钩选,Excel将原文和翻译内容共存在同一个单元格中\n PDF将原文页面+翻译页面都交错保存到文档,\n 使用双页浏览时,可以对照查看. 是个很实用的翻译模式\n不勾选,仅保存翻译页面",
+        "en": "Valid for PDF/Excel only.\nIf checked, Excel keeps both source and translation in same cell.\nPDF saves source + translated pages interleaved.\nUseful for dual-page viewing.\nUnchecked: Save translated pages only."
+    },
+    "tip_ignore_english": {
+        "zh": "一些文档中的英文为专有名词, 在中日互译等场合,\n可以在翻译时忽略掉,如果强制翻译,反而不美观",
+        "en": "Some English terms are proper nouns.\nIn CN-JP translation etc., ignoring them may look better."
+    },
+    "tip_continue_mode": {
+        "zh": "如果之前翻译出错或者中断翻译,可以接着之前缓存的内容继续翻译,避免已经翻译的内容重新翻译",
+        "en": "Resume translation from cached content if previously interrupted or failed."
+    },
+    "msg_only_ppt": {
+        "zh": "仅支持PPT、PPTX文件",
+        "en": "Only PPT/PPTX files supported"
+    },
+    "msg_user_stop": {
+        "zh": "用户中断翻译\n",
+        "en": "Translation stopped by user\n"
+    },
+    "msg_progress_prefix": {
+        "zh": "翻译进度: ",
+        "en": "Progress: "
+    },
+    "status_model_not_loaded": {
+        "zh": "未加载模型",
+        "en": "Model not loaded"
+    },
+    "status_loading": {
+        "zh": "开始加载…",
+        "en": "Loading..."
+    },
+    "status_ready": {
+        "zh": "模型已就绪",
+        "en": "Model ready"
+    },
+    "status_loaded": {
+        "zh": "模型已加载",
+        "en": "Model loaded"
+    },
+    "err_json_parse": {
+        "zh": "返回数据json解析出错: ",
+        "en": "JSON parse error: "
+    },
+    "option_auto": {
+        "zh": "自动",
+        "en": "Auto"
+    },
+    "label_domain_desc": {
+        "zh": "专业领域描述，增强翻译准确性 可以编辑config/domain.txt json格式文件, 修改和增加选项",
+        "en": "Domain description improves accuracy. Edit config/domain.txt to modify options."
+    },
+    "default_domain_prompt": {
+        "zh": "请提供一个专业、准确的翻译。",
+        "en": "Please provide a professional and accurate translation."
+    },
+    "domain_general": {
+        "zh": "通用领域",
+        "en": "General Domain"
+    },
+    "msg_review_start": {
+        "zh": "开始评审翻译质量...\n",
+        "en": "Starting translation quality review...\n"
+    },
+    "msg_ppt_pages_prefix": {
+        "zh": "PPT文件共",
+        "en": "PPT has "
+    },
+    "msg_ppt_pages_suffix": {
+        "zh": "页\n",
+        "en": " pages\n"
+    },
+    "msg_reviewing_page_prefix": {
+        "zh": "正在评审第",
+        "en": "Reviewing page "
+    },
+    "msg_reviewing_page_suffix": {
+        "zh": "页...\n",
+        "en": "...\n"
+    },
+    "msg_no_content_page_prefix": {
+        "zh": "第",
+        "en": "Page "
+    },
+    "msg_no_content_page_suffix": {
+        "zh": "页没有需要评审的文本内容\n",
+        "en": " has no text content to review\n"
+    },
+    "msg_review_not_supported": {
+        "zh": "当前翻译模式不支持质量评审功能\n",
+        "en": "Current mode does not support quality review\n"
+    },
+    "msg_review_result_title_prefix": {
+        "zh": "\n第",
+        "en": "\nPage "
+    },
+    "msg_review_result_title_suffix": {
+        "zh": "页评审结果：\n",
+        "en": " Review Result:\n"
+    },
+    "msg_review_done": {
+        "zh": "翻译质量评审完成！\n",
+        "en": "Quality review completed!\n"
+    },
+    "msg_review_error": {
+        "zh": "评审过程中发生错误：",
+        "en": "Error during review: "
+    },
+    "msg_page_format_err": {
+        "zh": "输入的页面编号格式错误: ",
+        "en": "Invalid page number format: "
+    },
+    "msg_loading_tokenizer": {
+        "zh": "加载 tokenizer…",
+        "en": "Loading tokenizer…"
+    },
+    "msg_gpu_unavailable_fallback": {
+        "zh": "GPU 不可用，已回退到 CPU（查看告警详情）",
+        "en": "GPU unavailable, fallback to CPU (check warnings)"
+    },
+    "msg_checking_accelerator": {
+        "zh": "检查加速组件…",
+        "en": "Checking accelerator…"
+    },
+    "msg_loading_weights": {
+        "zh": "加载模型权重…",
+        "en": "Loading model weights…"
+    },
+    "msg_model_ready": {
+        "zh": "模型已就绪",
+        "en": "Model ready"
+    },
+    "msg_model_ready_with_device": {
+        "zh": "模型已就绪（{}）",
+        "en": "Model ready ({})"
+    },
+    "msg_cpu_torch_installed": {
+        "zh": "当前安装的是 CPU 版 PyTorch（torch.version.cuda 为 None）",
+        "en": "CPU version of PyTorch installed (torch.version.cuda is None)"
+    },
+    "msg_cuda_not_detected": {
+        "zh": "PyTorch 未检测到可用 CUDA（torch.cuda.is_available 为 False）",
+        "en": "PyTorch detected no available CUDA (torch.cuda.is_available is False)"
+    },
+    "msg_gpu_acceleration_disabled": {
+        "zh": "GPU 加速未启用",
+        "en": "GPU acceleration disabled"
+    },
+    "msg_install_cuda_torch_suggestion": {
+        "zh": "解决建议：安装带 CUDA 的 PyTorch（不是 +cpu 版本），并重启程序。",
+        "en": "Suggestion: Install PyTorch with CUDA (not +cpu version) and restart."
+    },
+    "msg_start_trans_pptx": {
+        "zh": "开始翻译PPTX文件,共{}页\n",
+        "en": "Start translating PPTX, total {} pages\n"
+    },
+    "msg_trans_page_progress": {
+        "zh": "开始翻译第{}页/共{}页... \n",
+        "en": "Translating page {}/{}... \n"
+    },
+    "msg_json_parse_error_prefix": {
+        "zh": "返回数据json解析出错: ",
+        "en": "JSON parse error: "
+    },
+    "msg_trans_file_saved_to": {
+        "zh": "翻译后的文件已保存到 ",
+        "en": "Translated file saved to "
+    },
+    "msg_page_data_mismatch": {
+        "zh": "页面翻译数据错位,请检查csv文件手动修正\n",
+        "en": "Page translation data mismatch. Please check CSV and fix manually.\n"
+    },
+    "msg_ppt_trans_error_prefix": {
+        "zh": "PPT翻译处理出错: ",
+        "en": "PPT translation error: "
+    },
+    "btn_about": {
+        "zh": "关于",
+        "en": "About"
+    },
+    "dlg_about_title": {
+        "zh": "关于",
+        "en": "About"
+    },
+    "dlg_about_author": {
+        "zh": "作者: ",
+        "en": "Author: "
+    },
+    "dlg_about_help": {
+        "zh": "在线帮助",
+        "en": "Online Help"
+    },
+    "dlg_about_opensource": {
+        "zh": "开源主页",
+        "en": "Open Source"
+    },
+    "confirm_delete": {
+        "zh": "确认删除",
+        "en": "Confirm Delete"
+    },
+    "msg_confirm_delete_model": {
+        "zh": "确定要删除模型 '{}' 吗？",
+        "en": "Are you sure you want to delete model '{}'?"
+    },
+    "select_file_btn": {
+        "zh": "文件选择",
+        "en": "Open File"
+    },
+    "tip_ppt_ignore_english": {
+        "zh": "很多专业PPT会有一些结构图,这些图中的专有英文名词,不管在中文,日文,英文中,都是英文,\n因此可以在翻译时忽略掉,如果强制翻译,反而不美观",
+        "en": "Many professional PPTs contain structural diagrams with proper nouns.\nIgnoring them during translation preserves layout and aesthetics."
+    },
+    "msg_hymt_not_init": {
+        "zh": "HYMT模型未初始化,请先加载模型",
+        "en": "HYMT model not initialized, please load model first"
+    },
+
+    "translate_prompt": {
+       "zh": "将以下文本翻译为{lang}，注意只需要输出翻译后的结果，不要额外解释：\n\n",
+       "en": "Translate the following segment into {en_name}, without additional explanation.\n\n"
+    },
+    
+    "tip_ppt_dual_output": {
+        "zh": "如果钩选,PPT将原文和译文共存\n 注意会影响排版",
+        "en": "If checked, PPT keeps both source and translation.\nNote: May affect layout."
+    }
+}
